@@ -1,0 +1,7 @@
+batch_size: 16
+k_neighbors: 3
+img_size: 224
+checkpoint_path: "./checkpoints/knn.npy"
+run_log: logs/run.log
+model_path: models/logo_recognizer.pkl
+data_dir: logos

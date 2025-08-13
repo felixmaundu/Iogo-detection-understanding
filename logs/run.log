@@ -1,0 +1,6 @@
+2025-04-17 15:10:55 - LogoRecognizer - INFO - Starting Logo Recognition CLI
+2025-04-17 15:11:17 - LogoRecognizer - INFO - Training model on data dir: logos
+2025-04-17 15:11:19 - LogoRecognizer - INFO - Model checkpoint saved to ./checkpoints/knn.npy
+2025-04-17 15:15:01 - LogoRecognizer - INFO - Starting Logo Recognition CLI
+2025-04-17 15:15:01 - LogoRecognizer - INFO - Loaded checkpoint from ./checkpoints/knn.npy
+2025-04-17 15:15:01 - LogoRecognizer - INFO - Predicting image: C:\Users\maundu\Downloads\mesh 1.png
